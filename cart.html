@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Your shopping cart — Anvaya Premium Indian Fashion">
+  <title>Cart — Anvaya</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥻</text></svg>">
+</head>
+<body>
+
+  <!-- ─── Announcement Bar ─── -->
+  <div class="announcement-bar">
+    ✦ Free shipping on orders above ₹5,000 &nbsp;|&nbsp; Easy 15-day returns ✦
+  </div>
+
+  <!-- ─── Navigation ─── -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <div class="nav-inner">
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+        <a href="index.html" class="nav-logo">
+          <span class="logo-main">ishakshi</span>
+        </a>
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="index.html">Home</a>
+          <a href="shop.html">Shop</a>
+          <a href="cart.html" class="active">Cart</a>
+          <a href="contact.html">Contact Us</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="nav-icon-btn search-open" aria-label="Search">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+          </button>
+          <a href="cart.html" class="nav-icon-btn" style="position:relative;" aria-label="Cart">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            <span class="cart-count" style="display:none;">0</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="cart.html">Cart</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+  </nav>
+
+  <!-- Search Overlay -->
+  <div class="search-overlay" id="search-overlay">
+    <div class="search-box">
+      <input type="text" id="search-input" placeholder="Search sarees, lehengas, kurtis…" autocomplete="off">
+      <button class="search-close" aria-label="Close search">✕</button>
+      <div id="search-results-overlay"></div>
+    </div>
+  </div>
+
+  <!-- ─── Cart Hero ─── -->
+  <section class="shop-hero">
+    <div class="container">
+      <span class="section-label">Your Selection</span>
+      <h1>Shopping <em style="font-style:italic;color:var(--cherry);">Cart</em></h1>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="sep">›</span>
+        <span>Cart</span>
+      </nav>
+    </div>
+  </section>
+
+  <!-- Progress Steps -->
+  <div style="background:#fff;border-bottom:1px solid var(--border);padding:16px 0;">
+    <div class="container">
+      <div style="display:flex;align-items:center;justify-content:center;gap:0;">
+        <div style="display:flex;align-items:center;gap:8px;">
+          <div style="width:28px;height:28px;background:var(--cherry);border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:0.75rem;font-weight:600;">1</div>
+          <span style="font-size:0.72rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--cherry);">Cart</span>
+        </div>
+        <div style="width:60px;height:1px;background:var(--border);margin:0 12px;"></div>
+        <div style="display:flex;align-items:center;gap:8px;opacity:0.4;">
+          <div style="width:28px;height:28px;background:var(--border);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:0.75rem;font-weight:600;">2</div>
+          <span style="font-size:0.72rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--muted);">Delivery</span>
+        </div>
+        <div style="width:60px;height:1px;background:var(--border);margin:0 12px;"></div>
+        <div style="display:flex;align-items:center;gap:8px;opacity:0.4;">
+          <div style="width:28px;height:28px;background:var(--border);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:0.75rem;font-weight:600;">3</div>
+          <span style="font-size:0.72rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--muted);">Payment</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ─── Cart Content ─── -->
+  <main class="container cart-page">
+    <div class="cart-layout">
+      <!-- Cart Items -->
+      <div>
+        <div id="cart-items">
+          <div class="loading-grid"><div class="spinner"></div></div>
+        </div>
+
+        <!-- Continue Shopping -->
+        <div style="margin-top:24px;padding-top:24px;border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
+          <a href="shop.html" style="display:inline-flex;align-items:center;gap:8px;font-size:0.78rem;font-weight:500;letter-spacing:1.5px;text-transform:uppercase;color:var(--cherry);">
+            ← Continue Shopping
+          </a>
+          <button onclick="clearCart()"
+                  style="font-size:0.75rem;font-weight:500;letter-spacing:1.5px;text-transform:uppercase;
+                         color:var(--muted);background:none;border:none;cursor:pointer;padding:8px;">
+            Clear Cart
+          </button>
+        </div>
+
+        <!-- Recently Viewed / Upsell -->
+        <div style="margin-top:48px;" id="upsell-section">
+          <span class="section-label">You May Also Like</span>
+          <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:24px;" id="upsell-products">
+          </div>
+        </div>
+      </div>
+
+      <!-- Cart Summary -->
+      <aside class="cart-summary" aria-label="Order summary">
+        <h3>Order Summary</h3>
+
+        <div class="summary-row">
+          <span>Subtotal (<span id="item-count">0</span> items)</span>
+          <span id="cart-subtotal">₹0</span>
+        </div>
+        <div class="summary-row">
+          <span>Shipping</span>
+          <span id="cart-shipping">₹199</span>
+        </div>
+        <div class="summary-row" id="discount-row" style="display:none;color:#1a7a4a;">
+          <span>Discount</span>
+          <span id="cart-discount">-₹0</span>
+        </div>
+        <div class="summary-row">
+          <span>GST (5%)</span>
+          <span id="cart-gst">₹0</span>
+        </div>
+
+        <div class="summary-row total">
+          <span>Total</span>
+          <span class="price" id="cart-total">₹0</span>
+        </div>
+
+        <!-- Coupon -->
+        <div class="coupon-input">
+          <input type="text" id="coupon-input" placeholder="COUPON CODE" aria-label="Coupon code">
+          <button onclick="applyCoupon()">Apply</button>
+        </div>
+        <div style="font-size:0.72rem;color:var(--muted);margin-top:4px;">
+          Try: ANVAYA10 · WELCOME15 · SAVE20
+        </div>
+
+        <button class="checkout-btn" onclick="initiateCheckout()">
+          🔒 &nbsp;Proceed to Checkout
+        </button>
+
+        <div class="secure-note">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          Secure checkout powered by Razorpay
+        </div>
+
+        <!-- Trust Badges -->
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px;padding-top:20px;border-top:1px solid var(--border);">
+          <div style="text-align:center;padding:12px 8px;background:var(--cream);border-radius:8px;">
+            <div style="font-size:1.2rem;margin-bottom:4px;">↩️</div>
+            <div style="font-size:0.65rem;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--ink-soft);">15-Day<br>Returns</div>
+          </div>
+          <div style="text-align:center;padding:12px 8px;background:var(--cream);border-radius:8px;">
+            <div style="font-size:1.2rem;margin-bottom:4px;">🔒</div>
+            <div style="font-size:0.65rem;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--ink-soft);">100%<br>Secure</div>
+          </div>
+          <div style="text-align:center;padding:12px 8px;background:var(--cream);border-radius:8px;">
+            <div style="font-size:1.2rem;margin-bottom:4px;">🚚</div>
+            <div style="font-size:0.65rem;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--ink-soft);">Free Ship<br>₹5000+</div>
+          </div>
+          <div style="text-align:center;padding:12px 8px;background:var(--cream);border-radius:8px;">
+            <div style="font-size:1.2rem;margin-bottom:4px;">✅</div>
+            <div style="font-size:0.65rem;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--ink-soft);">Authentic<br>Products</div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- ─── Footer ─── -->
+  <footer class="footer" style="margin-top:60px;">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;padding:40px 0;">
+        <p>© 2025 ishakshi. All rights reserved.</p>
+        <a href="index.html" style="font-family:var(--font-display);font-size:1.4rem;font-weight:500;letter-spacing:4px;color:rgba(255,255,255,0.6);">Anvaya</a>
+        <div class="footer-payment">
+          <span class="payment-badge">UPI</span>
+          <span class="payment-badge">Razorpay</span>
+          <span class="payment-badge">Visa</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script>
+    // Upsell products
+    document.addEventListener('DOMContentLoaded', () => {
+      const upsell = document.getElementById('upsell-products');
+      if (upsell && typeof PRODUCTS !== 'undefined') {
+        const picks = PRODUCTS.slice(4, 8);
+        upsell.innerHTML = picks.map(p => {
+          const colors = {'saree':['#8B1A2F','#C4405A'],'lehenga':['#4A1942','#7B3570'],'kurti':['#1A3A4A','#2E6B8A'],'suit':['#2D4A1A','#4E8A2E']};
+          const c = colors[p.category] || ['#9B1B30','#C4405A'];
+          return `
+          <div style="background:#fff;border-radius:8px;overflow:hidden;box-shadow:var(--shadow-sm);">
+            <div style="aspect-ratio:3/4;background:linear-gradient(135deg,${c[0]},${c[1]});display:flex;align-items:center;justify-content:center;font-size:2.5rem;">
+              ${{saree:'🥻',lehenga:'👗',kurti:'👚',suit:'✨'}[p.category]||'✨'}
+            </div>
+            <div style="padding:14px;">
+              <div style="font-size:0.6rem;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-bottom:4px;">${p.category}</div>
+              <div style="font-family:var(--font-display);font-size:0.95rem;margin-bottom:8px;">${p.name}</div>
+              <div style="font-weight:600;color:var(--cherry);font-size:0.9rem;margin-bottom:10px;">₹${p.price.toLocaleString('en-IN')}</div>
+              <button onclick="addToCart(${p.id})" data-product-id="${p.id}"
+                      style="width:100%;padding:9px;font-family:var(--font-body);font-size:0.65rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;background:var(--ink);color:#fff;border:none;border-radius:4px;cursor:pointer;transition:background 0.2s;"
+                      onmouseover="this.style.background='var(--cherry)'"
+                      onmouseout="this.style.background='var(--ink)'">
+                Add to Cart
+              </button>
+            </div>
+          </div>`;
+        }).join('');
+      }
+    });
+
+    function clearCart() {
+      if (confirm('Remove all items from cart?')) {
+        localStorage.removeItem('anvaya_cart');
+        location.reload();
+      }
+    }
+  </script>
+</body>
+</html>

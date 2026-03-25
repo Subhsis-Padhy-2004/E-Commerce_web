@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Anvaya — Premium Indian Women's Traditional Clothing. Sarees, Lehengas, Kurtis and more. Handcrafted luxury fashion.">
+  <title>ishakshi — Premium Indian Women's Fashion</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥻</text></svg>">
+</head>
+<body>
+
+  <!-- ─── Announcement Bar ─── -->
+  <div class="announcement-bar">
+    ✦ Free shipping on orders above ₹5,000 &nbsp;|&nbsp; Use code <strong>WELCOME15</strong> for 15% off &nbsp;|&nbsp; New Festive Collection Live ✦
+  </div>
+
+  <!-- ─── Navigation ─── -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <div class="nav-inner">
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+        <a href="index.html" class="nav-logo">
+          <span class="logo-main">Anvaya</span>
+          <span class="logo-sub">Since 2008 · Jaipur</span>
+        </a>
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="index.html" class="active">Home</a>
+          <a href="shop.html">Shop</a>
+          <a href="cart.html">Cart</a>
+          <a href="contact.html">Contact Us</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="nav-icon-btn search-open" aria-label="Search">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+          </button>
+          <button class="nav-icon-btn" aria-label="Wishlist">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </button>
+          <a href="cart.html" class="nav-icon-btn" style="position:relative;" aria-label="Cart">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            <span class="cart-count" style="display:none;">0</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="cart.html">Cart</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+  </nav>
+
+  <!-- ─── Search Overlay ─── -->
+  <div class="search-overlay" id="search-overlay">
+    <div class="search-box">
+      <input type="text" id="search-input" placeholder="Search sarees, lehengas, kurtis…" autocomplete="off">
+      <button class="search-close" aria-label="Close search">✕</button>
+      <div id="search-results-overlay"></div>
+    </div>
+  </div>
+
+  <!-- ─── Hero ─── -->
+  <section class="hero" aria-label="Hero banner">
+    <div class="hero-bg"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="dot"></span>
+          <span>New Festive 2025 Collection</span>
+        </div>
+        <h1 class="hero-title">
+          Wear the<br>
+          <em>Soul of India</em>
+        </h1>
+        <p class="hero-desc">
+          Handcrafted luxury ethnic wear for the modern Indian woman. Each piece tells a story of heritage, artistry, and timeless elegance.
+        </p>
+        <div class="hero-actions">
+          <a href="shop.html" class="btn btn-gold">Explore Collection</a>
+          <a href="#brand-story" class="btn btn-outline" style="color:rgba(255,255,255,0.8);border-color:rgba(255,255,255,0.3);">Our Story</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <span class="num counter" data-target="12000" data-suffix="+">0</span>
+        <span class="lbl">Happy Customers</span>
+      </div>
+      <div class="hero-stat">
+        <span class="num counter" data-target="500" data-suffix="+">0</span>
+        <span class="lbl">Designs</span>
+      </div>
+      <div class="hero-stat">
+        <span class="num counter" data-target="15" data-suffix=" Yrs">0</span>
+        <span class="lbl">Heritage</span>
+      </div>
+    </div>
+    <div class="scroll-indicator" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ─── Marquee Strip ─── -->
+  <div class="marquee-strip" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="marquee-item">Handwoven Silks <span class="sep"></span></div>
+      <div class="marquee-item">Authentic Zari Work <span class="sep"></span></div>
+      <div class="marquee-item">Free Shipping Above ₹5000 <span class="sep"></span></div>
+      <div class="marquee-item">Festive Collection 2025 <span class="sep"></span></div>
+      <div class="marquee-item">Pure Kanjivaram Sarees <span class="sep"></span></div>
+      <div class="marquee-item">Bridal Lehengas <span class="sep"></span></div>
+      <div class="marquee-item">Block Print Kurtis <span class="sep"></span></div>
+      <div class="marquee-item">Easy Returns <span class="sep"></span></div>
+    </div>
+  </div>
+
+  <!-- ─── Categories ─── -->
+  <section class="categories section-pad" id="categories">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-label">Browse by Category</span>
+        <h2 class="section-title">Shop the <em>Collection</em></h2>
+        <p class="section-sub">From bridal couture to everyday elegance — discover the full spectrum of Indian femininity</p>
+      </div>
+      <div class="categories-grid" id="categories-grid">
+        <!-- Rendered by JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── Featured Products ─── -->
+  <section class="featured section-pad" id="featured">
+    <div class="container">
+      <div class="featured-header">
+        <div>
+          <span class="section-label">Hand Picked</span>
+          <h2 class="section-title">Featured <em>Pieces</em></h2>
+        </div>
+        <a href="shop.html" class="btn btn-outline">View All Products</a>
+      </div>
+      <div class="products-grid" id="featured-products">
+        <!-- Rendered by JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── Brand Story ─── -->
+  <section class="brand-story section-pad" id="brand-story">
+    <div class="container">
+      <div class="brand-story-grid">
+        <div class="story-content">
+          <span class="section-label">Our Heritage</span>
+          <h2 class="section-title" style="color:#fff;">
+            Crafted with<br><em>Love & Legacy</em>
+          </h2>
+          <p class="story-body">
+            Founded in 2008 in the heart of Jaipur, Anvaya was born from a dream to bring the magnificent craftsmanship of India's master weavers to women across the country. Every thread, every motif, and every embellishment carries a story passed down through generations.
+          </p>
+          <p class="story-body" style="margin-top:0;">
+            We work directly with artisans from Varanasi, Kanchipuram, Lucknow, and Jaipur — ensuring authentic quality, fair wages, and the preservation of our cultural heritage.
+          </p>
+          <a href="contact.html" class="btn btn-gold">Meet Our Artisans</a>
+          <div class="story-features reveal">
+            <div class="story-feature">
+              <div class="icon">🪡</div>
+              <h4>Master Weavers</h4>
+              <p>Partnering with 200+ artisan families</p>
+            </div>
+            <div class="story-feature">
+              <div class="icon">✅</div>
+              <h4>Certified Authentic</h4>
+              <p>GI Tagged & Handloom certified products</p>
+            </div>
+            <div class="story-feature">
+              <div class="icon">♻️</div>
+              <h4>Sustainable</h4>
+              <p>Natural dyes, eco-friendly packaging</p>
+            </div>
+            <div class="story-feature">
+              <div class="icon">🚚</div>
+              <h4>Pan-India Delivery</h4>
+              <p>Shipped to 19,000+ pin codes</p>
+            </div>
+          </div>
+        </div>
+        <div class="story-image-stack">
+          <div class="story-img-main"
+              style="background:linear-gradient(160deg,#6D0E1F 0%,#C4405A 60%,#E8A0A8 100%);
+                      display:flex;align-items:center;justify-content:center;font-size:8rem;border-radius:12px;">
+            🥻
+          </div>
+          <div class="story-img-accent"
+              style="background:linear-gradient(160deg,#4A1942 0%,#7B3570 100%);
+                      display:flex;align-items:center;justify-content:center;font-size:5rem;border-radius:12px;border:4px solid #1A0A0F;">
+            👗
+          </div>
+          <div class="story-award">
+            <div class="aw-num">15+</div>
+            <div class="aw-lbl">Years of<br>Excellence</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── Testimonials ─── -->
+  <section class="section-pad" style="background:var(--warm-white);">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-label">Customer Love</span>
+        <h2 class="section-title">What They <em>Say</em></h2>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:56px;" class="reveal">
+        <div style="background:#fff;padding:32px;border-radius:12px;box-shadow:var(--shadow-sm);">
+          <div style="color:var(--gold);font-size:1.2rem;margin-bottom:16px;">★★★★★</div>
+          <p style="font-family:var(--font-display);font-size:1.05rem;font-style:italic;color:var(--ink);line-height:1.7;margin-bottom:20px;">"The Banarasi silk saree I ordered was absolutely stunning. The craftsmanship is beyond anything I've seen in a store."</p>
+          <div style="display:flex;align-items:center;gap:12px;">
+            <div style="width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--cherry),var(--cherry-light));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:600;">P</div>
+            <div>
+              <div style="font-weight:600;font-size:0.87rem;color:var(--ink);">Priya Sharma</div>
+              <div style="font-size:0.75rem;color:var(--muted);">Delhi · Verified Buyer</div>
+            </div>
+          </div>
+        </div>
+        <div style="background:#fff;padding:32px;border-radius:12px;box-shadow:var(--shadow-sm);">
+          <div style="color:var(--gold);font-size:1.2rem;margin-bottom:16px;">★★★★★</div>
+          <p style="font-family:var(--font-display);font-size:1.05rem;font-style:italic;color:var(--ink);line-height:1.7;margin-bottom:20px;">"Wore the bridal lehenga on my wedding. Every guest asked where I got it from. Fast delivery, exquisite quality!"</p>
+          <div style="display:flex;align-items:center;gap:12px;">
+            <div style="width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--gold),#b8933f);display:flex;align-items:center;justify-content:center;color:var(--ink);font-weight:600;">A</div>
+            <div>
+              <div style="font-weight:600;font-size:0.87rem;color:var(--ink);">Ananya Patel</div>
+              <div style="font-size:0.75rem;color:var(--muted);">Mumbai · Verified Buyer</div>
+            </div>
+          </div>
+        </div>
+        <div style="background:#fff;padding:32px;border-radius:12px;box-shadow:var(--shadow-sm);">
+          <div style="color:var(--gold);font-size:1.2rem;margin-bottom:16px;">★★★★★</div>
+          <p style="font-family:var(--font-display);font-size:1.05rem;font-style:italic;color:var(--ink);line-height:1.7;margin-bottom:20px;">"Finally found a brand that values authenticity. The Kanjivaram saree looks exactly like the photo. Love it!"</p>
+          <div style="display:flex;align-items:center;gap:12px;">
+            <div style="width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,#1A3A4A,#2E6B8A);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:600;">R</div>
+            <div>
+              <div style="font-weight:600;font-size:0.87rem;color:var(--ink);">Rekha Iyer</div>
+              <div style="font-size:0.75rem;color:var(--muted);">Chennai · Verified Buyer</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── Newsletter ─── -->
+  <section class="newsletter section-pad">
+    <div class="container">
+      <div class="newsletter-box reveal">
+        <div class="newsletter-icon">✉️</div>
+        <span class="section-label">Stay in Touch</span>
+        <h2 class="section-title" style="font-size:1.8rem;">Get Exclusive <em>Offers</em></h2>
+        <p class="section-sub" style="font-size:0.88rem;">Be the first to know about new arrivals, festive sales, and artisan stories.</p>
+        <form class="nl-form" onsubmit="event.preventDefault();showToast('Thank you for subscribing! 🎉','✉');">
+          <input type="email" placeholder="Your email address" required>
+          <button type="submit">Subscribe</button>
+        </form>
+        <p class="nl-note">No spam, ever. Unsubscribe anytime.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── Footer ─── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div>
+            <span class="logo-main">ishakshi</span>
+            <span class="logo-sub">sakshi mo dhana</span>
+          </div>
+          <p class="footer-desc">Celebrating the art of Indian weaving through premium traditional clothing for the modern woman.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Facebook">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Pinterest">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.236 2.636 7.855 6.356 9.312-.088-.791-.167-2.005.035-2.868.181-.78 1.172-4.97 1.172-4.97s-.299-.598-.299-1.482c0-1.388.806-2.428 1.808-2.428.853 0 1.267.641 1.267 1.408 0 .858-.546 2.140-.828 3.330-.236.995.499 1.806 1.476 1.806 1.771 0 3.134-1.867 3.134-4.563 0-2.386-1.716-4.052-4.165-4.052-2.837 0-4.5 2.128-4.5 4.327 0 .857.33 1.776.74 2.279.08.1.092.187.068.288-.075.313-.243.995-.276 1.134-.044.183-.146.222-.337.134-1.249-.581-2.03-2.407-2.03-3.874 0-3.154 2.292-6.052 6.608-6.052 3.469 0 6.165 2.473 6.165 5.776 0 3.447-2.173 6.220-5.190 6.220-1.013 0-1.966-.527-2.292-1.148l-.623 2.378c-.226.869-.835 1.958-1.244 2.621.937.29 1.931.446 2.962.446 5.523 0 10-4.477 10-10S17.523 2 12 2z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="YouTube">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="currentColor" stroke="none"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <div class="footer-links">
+            <a href="shop.html?category=saree">Sarees</a>
+            <a href="shop.html?category=lehenga">Lehengas</a>
+            <a href="shop.html?category=kurti">Kurtis</a>
+            <a href="shop.html?category=suit">Suit Sets</a>
+            <a href="shop.html">New Arrivals</a>
+            <a href="shop.html">Sale</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Help</h4>
+          <div class="footer-links">
+            <a href="#">Sizing Guide</a>
+            <a href="#">Shipping Policy</a>
+            <a href="#">Returns & Exchange</a>
+            <a href="#">Care Instructions</a>
+            <a href="#">Track Order</a>
+            <a href="contact.html">Contact Us</a>
+          </div>
+        </div>
+
+        <div class="footer-col footer-contact">
+          <h4>Contact</h4>
+          <p><strong>📍 Address</strong><br>UG-5,bindal enclave -121013<br>Grewater noida, India</p>
+          <p style="margin-top:14px;"><strong>📞 Phone</strong><br>+91 9999999999</p>
+          <p style="margin-top:14px;"><strong>✉️ Email</strong><br>hello@ishakshi.in</p>
+          <p style="margin-top:14px;"><strong>🕐 Hours</strong><br>Mon–Sat: 10am – 7pm</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 ishakshi. All rights reserved. Crafted with ♥ in India.</p>
+        <div class="footer-payment">
+          <span class="payment-badge">UPI</span>
+          <span class="payment-badge">Razorpay</span>
+          <span class="payment-badge">Visa</span>
+          <span class="payment-badge">MC</span>
+          <span class="payment-badge">NetBanking</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

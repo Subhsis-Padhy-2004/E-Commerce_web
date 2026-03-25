@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shop Anvaya's premium Indian women's traditional clothing — Sarees, Lehengas, Kurtis and more.">
+  <title>Shop — ishakshi</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥻</text></svg>">
+</head>
+<body>
+
+  <!-- ─── Announcement Bar ─── -->
+  <div class="announcement-bar">
+    ✦ Free shipping on orders above ₹5,000 &nbsp;|&nbsp; Use code <strong>WELCOME15</strong> for 15% off ✦
+  </div>
+
+  <!-- ─── Navigation ─── -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <div class="nav-inner">
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+        <a href="index.html" class="nav-logo">
+          <span class="logo-main">ishakshi</span>
+          
+        </a>
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="index.html">Home</a>
+          <a href="shop.html" class="active">Shop</a>
+          <a href="cart.html">Cart</a>
+          <a href="contact.html">Contact Us</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="nav-icon-btn search-open" aria-label="Search">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+          </button>
+          <button class="nav-icon-btn" aria-label="Wishlist">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </button>
+          <a href="cart.html" class="nav-icon-btn" style="position:relative;" aria-label="Cart">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            <span class="cart-count" style="display:none;">0</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="cart.html">Cart</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+  </nav>
+
+  <!-- Search Overlay -->
+  <div class="search-overlay" id="search-overlay">
+    <div class="search-box">
+      <input type="text" id="search-input" placeholder="Search sarees, lehengas, kurtis…" autocomplete="off">
+      <button class="search-close" aria-label="Close search">✕</button>
+      <div id="search-results-overlay"></div>
+    </div>
+  </div>
+
+  <!-- ─── Shop Hero ─── make it fast-->
+  <section class="shop-hero">
+    <div class="container">
+      <span class="section-label">The Full Collection</span>
+      <h1>Our <em style="font-style:italic;color:var(--cherry);">Collection</em></h1>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="sep">›</span>
+        <span>Shop</span>
+      </nav>
+    </div>
+  </section>
+
+  <!-- Category Quick Filters -->
+  <div style="background:#fff;border-bottom:1px solid var(--border);padding:0;">
+    <div class="container">
+      <div style="display:flex;gap:0;overflow-x:auto;scrollbar-width:none;">
+        <button onclick="filterByCategory('all')" class="cat-quick-btn active"
+                style="padding:16px 24px;border:none;background:none;font-family:var(--font-body);font-size:0.72rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--ink);border-bottom:2px solid var(--cherry);white-space:nowrap;cursor:pointer;transition:all 0.2s;">
+          All
+        </button>
+        <button onclick="filterByCategory('saree')" class="cat-quick-btn"
+                style="padding:16px 24px;border:none;background:none;font-family:var(--font-body);font-size:0.72rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--muted);border-bottom:2px solid transparent;white-space:nowrap;cursor:pointer;transition:all 0.2s;">
+          Sarees
+        </button>
+        <button onclick="filterByCategory('lehenga')" class="cat-quick-btn"
+                style="padding:16px 24px;border:none;background:none;font-family:var(--font-body);font-size:0.72rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--muted);border-bottom:2px solid transparent;white-space:nowrap;cursor:pointer;transition:all 0.2s;">
+          Lehengas
+        </button>
+        <button onclick="filterByCategory('kurti')" class="cat-quick-btn"
+                style="padding:16px 24px;border:none;background:none;font-family:var(--font-body);font-size:0.72rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--muted);border-bottom:2px solid transparent;white-space:nowrap;cursor:pointer;transition:all 0.2s;">
+          Kurtis
+        </button>
+        <button onclick="filterByCategory('suit')" class="cat-quick-btn"
+                style="padding:16px 24px;border:none;background:none;font-family:var(--font-body);font-size:0.72rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--muted);border-bottom:2px solid transparent;white-space:nowrap;cursor:pointer;transition:all 0.2s;">
+          Suit Sets
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ─── Shop Layout ─── -->
+  <main class="container">
+    <div class="shop-layout">
+
+      <!-- Filters Sidebar -->
+      <aside class="filters-sidebar" aria-label="Product filters">
+
+        <div class="filter-group">
+          <div class="filter-title">Category</div>
+          <div class="filter-options">
+            <label class="filter-option">
+              <input type="checkbox" name="category" value="saree">
+              <span class="filter-label">Saree</span>
+              <span class="filter-count">48</span>
+            </label>
+            <label class="filter-option">
+              <input type="checkbox" name="category" value="lehenga">
+              <span class="filter-label">Lehenga</span>
+              <span class="filter-count">36</span>
+            </label>
+            <label class="filter-option">
+              <input type="checkbox" name="category" value="kurti">
+              <span class="filter-label">Kurti</span>
+              <span class="filter-count">72</span>
+            </label>
+            <label class="filter-option">
+              <input type="checkbox" name="category" value="suit">
+              <span class="filter-label">Suit Set</span>
+              <span class="filter-count">55</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <div class="filter-title">Price Range</div>
+          <div class="price-range-slider">
+            <input type="range" id="price-range" min="1000" max="100000" value="100000" step="500">
+            <div class="price-display">
+              <span>₹1,000</span>
+              <span id="price-max-display">₹1,00,000</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <div class="filter-title">Fabric</div>
+          <div class="filter-options">
+            <label class="filter-option">
+              <input type="checkbox" name="fabric" value="silk">
+              <span class="filter-label">Pure Silk</span>
+            </label>
+            <label class="filter-option">
+              <input type="checkbox" name="fabric" value="cotton">
+              <span class="filter-label">Cotton</span>
+            </label>
+            <label class="filter-option">
+              <input type="checkbox" name="fabric" value="georgette">
+              <span class="filter-label">Georgette</span>
+            </label>
+            <label class="filter-option">
+              <input type="checkbox" name="fabric" value="organza">
+              <span class="filter-label">Organza</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <div class="filter-title">Occasion</div>
+          <div class="filter-options">
+            <label class="filter-option">
+              <input type="checkbox" name="occasion" value="bridal">
+              <span class="filter-label">Bridal</span>
+            </label>
+            <label class="filter-option">
+              <input type="checkbox" name="occasion" value="festive">
+              <span class="filter-label">Festive</span>
+            </label>
+            <label class="filter-option">
+              <input type="checkbox" name="occasion" value="casual">
+              <span class="filter-label">Casual / Daily</span>
+            </label>
+            <label class="filter-option">
+              <input type="checkbox" name="occasion" value="office">
+              <span class="filter-label">Office Wear</span>
+            </label>
+          </div>
+        </div>
+
+        <button onclick="clearFilters()"
+                style="width:100%;padding:12px;border:1.5px solid var(--border);border-radius:4px;
+                      background:none;font-family:var(--font-body);font-size:0.72rem;font-weight:600;
+                      letter-spacing:2px;text-transform:uppercase;color:var(--muted);cursor:pointer;
+                      transition:all 0.2s;"
+                onmouseover="this.style.borderColor='var(--cherry)';this.style.color='var(--cherry)';"
+                onmouseout="this.style.borderColor='var(--border)';this.style.color='var(--muted)';">
+          Clear All Filters
+        </button>
+      </aside>
+
+      <!-- Products Grid -->
+      <div>
+        <div class="shop-toolbar">
+          <span class="product-count" id="product-count">8 Products</span>
+          <div style="display:flex;align-items:center;gap:12px;">
+            <select class="sort-select" id="sort-select" aria-label="Sort products">
+              <option value="default">Sort: Featured</option>
+              <option value="newest">Newest First</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="name-asc">Name: A–Z</option>
+            </select>
+            <div class="view-toggle" role="group" aria-label="View mode">
+              <button class="view-btn active" title="Grid view" onclick="setView('grid', this)">
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor"><rect x="0" y="0" width="6" height="6"/><rect x="10" y="0" width="6" height="6"/><rect x="0" y="10" width="6" height="6"/><rect x="10" y="10" width="6" height="6"/></svg>
+              </button>
+              <button class="view-btn" title="List view" onclick="setView('list', this)">
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor"><rect x="0" y="0" width="16" height="3"/><rect x="0" y="6" width="16" height="3"/><rect x="0" y="12" width="16" height="3"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="shop-products-grid" id="shop-products">
+          <!-- Products rendered by JS -->
+          <div class="loading-grid"><div class="spinner"></div></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ─── Footer ─── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;padding:40px 0;">
+        <p>© 2026 ishakshi. All rights reserved.</p>
+        <a href="index.html" style="font-family:var(--font-display);font-size:1.4rem;font-weight:500;letter-spacing:4px;color:rgba(255,255,255,0.6);">ishakshi</a>
+        <div class="footer-payment">
+          <span class="payment-badge">UPI</span>
+          <span class="payment-badge">Razorpay</span>
+          <span class="payment-badge">Visa</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script>
+    // Quick category filter from tab bar
+    function filterByCategory(category) {
+      document.querySelectorAll('.cat-quick-btn').forEach(btn => {
+        btn.style.color = 'var(--muted)';
+        btn.style.borderBottomColor = 'transparent';
+      });
+      event.target.style.color = 'var(--ink)';
+      event.target.style.borderBottomColor = 'var(--cherry)';
+
+      if (category === 'all') {
+        document.querySelectorAll('input[name="category"]').forEach(cb => cb.checked = false);
+      } else {
+        document.querySelectorAll('input[name="category"]').forEach(cb => {
+          cb.checked = cb.value === category;
+        });
+      }
+      // Trigger filter re-render
+      document.querySelectorAll('input[name="category"]')[0]?.dispatchEvent(new Event('change'));
+    }
+
+    // Clear all filters
+    function clearFilters() {
+      document.querySelectorAll('input[type="checkbox"]').forEach(cb => cb.checked = false);
+      const pr = document.getElementById('price-range');
+      if (pr) { pr.value = 100000; document.getElementById('price-max-display').textContent = '₹1,00,000'; }
+      document.getElementById('sort-select').value = 'default';
+      document.querySelectorAll('.cat-quick-btn').forEach((btn, i) => {
+        btn.style.color = i === 0 ? 'var(--ink)' : 'var(--muted)';
+        btn.style.borderBottomColor = i === 0 ? 'var(--cherry)' : 'transparent';
+      });
+      document.querySelectorAll('input[name="category"]')[0]?.dispatchEvent(new Event('change'));
+    }
+
+    // View toggle (grid/list)
+    function setView(type, btn) {
+      document.querySelectorAll('.view-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const grid = document.getElementById('shop-products');
+      if (type === 'list') {
+        grid.style.gridTemplateColumns = '1fr';
+      } else {
+        grid.style.gridTemplateColumns = '';
+      }
+    }
+  </script>
+</body>
+</html>
